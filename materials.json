@@ -590,8 +590,8 @@
    "source": "イラストセンター",
    "url": "https://illustcenter.com/2026/03/01/alcohol/",
    "author": "イラストセンター",
-   "license": "利用条件は2026-12-04に湊音さんが確認済み。内容はこの一覧に未記録",
-   "creditRequired": "未記録(HPにはまだ表記していない)",
+   "license": "個人・法人・商用を問わず無料。Webサイトでの利用OK。クレジットは不要(表記すると喜ばれる)。一度に使えるイラストは20点まで(公式X登録者は30点まで。超える場合や高解像度・ベクターはsupport@illustcenter.comへ連絡)。同じイラストを複数箇所に使うのはOK。素材の再配布・改変データの再配布、素材を主な商品価値とするグッズやテンプレートの販売、生成AIの学習への利用は禁止。サイトのイラストはすべて管理人R-DESIGNが制作したオリジナル",
+   "creditRequired": "不要(HPには表記する)",
    "credit": {
     "label": "お酒のイラスト",
     "name": "イラストセンター",
@@ -603,33 +603,39 @@
      "items": "お酒の瓶・グラスの絵(メニューの棚、カードの縁、フッター)"
     }
    ],
-   "status": "要確認",
-   "notes": "規約を見直して、この欄を埋める。ぴかちゅーHPのフッターにクレジットを足す必要がある",
-   "redistribution": false
+   "status": "確認済み",
+   "notes": "ぴかちゅーHPで使っているお酒の絵(瓶・箱・グラス)の種類が20点を超えていないか、数えて確認する。超えるなら作者に連絡するか、公式Xに登録する",
+   "redistribution": false,
+   "termsUrl": "https://illustcenter.com/terms/"
   },
   {
    "id": "pikachu-bar-photo",
-   "name": "バーカウンターの写真",
+   "name": "バーカウンターの写真(ぱくたそ・2枚)",
    "type": "photo",
-   "source": "出典不明",
-   "url": "",
-   "author": "",
-   "license": "出典と利用条件が未記録(2026-12-04に利用条件の確認は済んだと聞いている)",
-   "creditRequired": "未記録",
+   "source": "ぱくたそ(すしぱく)",
+   "url": "https://www.pakutaso.com/20200658153ibus-2.html",
+   "author": "すしぱく",
+   "license": "商用利用可。素材を商品化して販売することは不可。クレジットは必須ではないが、「フリー素材ぱくたそ」とURLの表記が推奨されている。加工・合成は可。取得したデータを使い、素材への直リンクは禁止。再配布は条件付き。企業ロゴやラベルが写る場合は、ぼかしやトリミングが推奨されている",
+   "creditRequired": "任意(推奨)。HPのクレジットには載せる",
    "credit": {
     "label": "バーカウンターの写真",
-    "name": "(出典を記入)",
-    "url": ""
+    "name": "フリー素材ぱくたそ(すしぱく)",
+    "url": "https://www.pakutaso.com/"
    },
    "usedOn": [
     {
      "site": "pikachu",
-     "items": "全ページ共通の固定背景(bar.webp・counter.webp)"
+     "items": "全ページ共通の背景(bar.webp)= 「落ち着いた照明の木製カウンターバーの店内」(ID 37458)"
+    },
+    {
+     "site": "pikachu",
+     "items": "ページ移動のカウンター(counter-full.webp)= 「シーリングライトに照らされた木製バーのカウンターと酒棚」(ID 37457、https://www.pakutaso.com/20200607153ibus-1.html)"
     }
    ],
-   "status": "要確認",
-   "notes": "出典サイトが分かれば記録して、HPのクレジットに載せる",
-   "redistribution": false
+   "status": "確認済み",
+   "notes": "2枚とも、ぱくたその写真素材のページで見た目が一致することを確認した(2026-12-09)。ぱくたそにはAI素材も並ぶが、この2枚は撮影者「すしぱく」の写真。酒棚の日本酒ラベルなどは暗くして読めない状態にしてある",
+   "redistribution": false,
+   "termsUrl": "https://www.pakutaso.com/userpolicy.html"
   },
   {
    "id": "pikachu-own-art",

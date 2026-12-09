@@ -63,8 +63,8 @@
    "source": "イラストイメージ",
    "url": "https://illustimage.com/",
    "author": "イラストイメージ",
-   "license": "規約は未確認",
-   "creditRequired": "未確認",
+   "license": "商用利用可(広告・販促物・Webサイトにも使える。回数・期限の制限なし)。加工は自由。クレジットは必須ではない(あるとありがたい)。無料素材の転売、他の素材サイトへのアップロード(編集後も)、LINEスタンプへの利用、独占的な使用は禁止。サイトの画像を画像生成AIの学習データに使うことは禁止。生成AIに画像をアップロードして類似画像を作る場合は有料ライセンスが必要",
+   "creditRequired": "任意(HPでは表記している)",
    "credit": {
     "label": "イラスト",
     "name": "イラストイメージ",
@@ -80,9 +80,10 @@
      "items": "風船(https://illustimage.com/?dl=6139)"
     }
    ],
-   "status": "要確認",
-   "notes": "規約を確認して、この欄を埋める",
-   "redistribution": false
+   "status": "確認済み",
+   "notes": "大きいサイズの画像は有料。有料商品・グッズへの利用は、FAQと商品説明で記述が食い違うので使わない",
+   "redistribution": false,
+   "termsUrl": "https://illustimage.com/help.php"
   },
   {
    "id": "free-icons",
@@ -91,8 +92,8 @@
    "source": "フリーアイコンズ",
    "url": "https://free-icons.net/",
    "author": "フリーアイコンズ",
-   "license": "規約は未確認",
-   "creditRequired": "未確認",
+   "license": "個人・商用とも無料で利用可。クレジット・連絡は不要。加工は自由。サイト・ブログ・バナー・アプリ・印刷物・動画・SNSなどで使える。素材そのものの再配布・販売は禁止。素材がデザインの主体になるグッズ販売は原則禁止。会員登録不要、数量の上限なし",
+   "creditRequired": "不要(HPでは表記している)",
    "credit": {
     "label": "アイコン",
     "name": "フリーアイコンズ",
@@ -104,9 +105,10 @@
      "items": "ホーム・封筒・ゲーム機・お部屋の掲示板"
     }
    ],
-   "status": "要確認",
+   "status": "確認済み",
    "notes": "規約を確認して、この欄を埋める",
-   "redistribution": false
+   "redistribution": false,
+   "termsUrl": "https://free-icons.net/about/"
   },
   {
    "id": "flat-icon-design",
@@ -139,7 +141,7 @@
    "source": "Kenney",
    "url": "https://kenney.nl/assets/furniture-kit",
    "author": "Kenney",
-   "license": "Kenneyの素材は、公式にはCC0(著作権放棄)として配布されている。この点は未再確認",
+   "license": "CC0(著作権放棄)。商用利用を含めて自由に使える。クレジットは必須ではない",
    "creditRequired": "不要(HPでは表記している)",
    "credit": {
     "label": "3D家具",
@@ -152,8 +154,8 @@
      "items": "お部屋の3D家具(ベッド・机・本棚・椅子・ラグ・ランプ・植木・ノートPC)"
     }
    ],
-   "status": "要確認",
-   "notes": "ライセンス表記を再確認する",
+   "status": "確認済み",
+   "notes": "",
    "redistribution": false
   },
   {
@@ -187,8 +189,8 @@
    "source": "BOOTH(紺崎イラスト堂)",
    "url": "https://booth.pm/ja/items/6981268",
    "author": "紺崎イラスト堂",
-   "license": "規約は未確認",
-   "creditRequired": "未確認",
+   "license": "商用利用OK。公共良俗に反する使用以外は自由に使える。クレジット・使用報告は任意。加工・再配布禁止・Webサイトでの使用・AI使用の有無はページに記載なし",
+   "creditRequired": "任意(HPでは表記している)",
    "credit": {
     "label": "天使界隈トレカ風素材",
     "name": "紺崎イラスト堂",
@@ -200,8 +202,8 @@
      "items": "使用箇所は未記録"
     }
    ],
-   "status": "要確認",
-   "notes": "規約を確認して、この欄を埋める",
+   "status": "一部未確認",
+   "notes": "ページに記載のない項目(再配布禁止、Webサイトでの使用、AI使用の有無)は、作者のBOOTHページ(creatorofnavy.booth.pm)か作者に確認する",
    "redistribution": false
   },
   {
@@ -211,8 +213,8 @@
    "source": "BOOTH(ササミストリート)",
    "url": "https://booth.pm/ja/items/4996583",
    "author": "ササミストリート",
-   "license": "規約は未確認",
-   "creditRequired": "未確認",
+   "license": "ページに書かれている使用範囲は、TRPGのセッションと関連動画での使用。色変更・加筆・合成・トリミングはOK。原型がわからなくなるほどの加工、公序良俗に反する利用、再配布は禁止。著作権は放棄していない。クレジット・使用報告は不要。商用利用とWebサイトでの使用は明記なし",
+   "creditRequired": "不要(HPでは表記している)",
    "credit": {
     "label": "たぬきのイラスト",
     "name": "ササミストリート",
@@ -224,8 +226,8 @@
      "items": "アイコンのたぬき(15種、訪問のたびに変わる)"
     }
    ],
-   "status": "要確認",
-   "notes": "規約を確認して、この欄を埋める",
+   "status": "要確認(商用利用が明記なし)",
+   "notes": "有償で受けたHPに使っているので、商用利用が許されるか作者に確認するのが安全。確認できるまで新しいHPには使わない。ダウンロードに規約文書が同梱されているか見る",
    "redistribution": false
   },
   {
@@ -235,8 +237,8 @@
    "source": "BOOTH(かわいい素材屋さん・甘樫)",
    "url": "https://booth.pm/ja/items/7387531",
    "author": "甘樫",
-   "license": "規約は未確認",
-   "creditRequired": "未確認",
+   "license": "商用利用OK。イラストや動画素材として使用OK。クレジットは任意。使用条件として、出品者のX投稿に「いいね」とリポストをすること(フォローは不要)。加工・再配布禁止・Webサイトでの使用・AI使用の有無はページに記載なし",
+   "creditRequired": "任意(HPでは表記している)",
    "credit": {
     "label": "しゃぼん玉",
     "name": "甘樫(BOOTH・かわいい素材屋さん)",
@@ -248,8 +250,8 @@
      "items": "しゃぼん玉"
     }
    ],
-   "status": "要確認",
-   "notes": "規約を確認して、この欄を埋める",
+   "status": "一部未確認",
+   "notes": "使うときは出品者のX投稿にいいね＆リポストする。ページに記載のない項目は出品者に確認する",
    "redistribution": false
   },
   {
@@ -283,8 +285,8 @@
    "source": "チコデザ",
    "url": "https://chicodeza.com/",
    "author": "チコデザ",
-   "license": "クレジット表記なしで使えると案内されている素材がある。一部は有料(500円)の素材",
-   "creditRequired": "素材による(HPでは表記している)",
+   "license": "無料のフリーイラストはクレジット表記不要。チラシ・web・YouTubeなど様々な用途で利用可能。高解像度版やaiデータは有料(BOOTH)。商用向けの高画質版の依頼は500円から。加工・再配布禁止などの詳細は規約ページに",
+   "creditRequired": "不要(HPでは表記している)",
    "credit": {
     "label": "蝶のイラスト",
     "name": "チコデザ",
@@ -296,9 +298,10 @@
      "items": "蝶のイラスト"
     }
    ],
-   "status": "要確認",
-   "notes": "使う素材ごとに規約を確認する",
-   "redistribution": false
+   "status": "一部未確認",
+   "notes": "規約ページの本文は未確認",
+   "redistribution": false,
+   "termsUrl": "https://chicodeza.com/terms.html"
   },
   {
    "id": "illustrator-factory",
@@ -321,7 +324,7 @@
     }
    ],
    "status": "要確認",
-   "notes": "規約を確認して、この欄を埋める",
+   "notes": "規約ページを取得できなかった(サイトの自動アクセス設定のため)。ブラウザで確認する",
    "redistribution": false
   },
   {
@@ -345,7 +348,7 @@
     }
    ],
    "status": "要確認",
-   "notes": "イラストACの規約を確認する",
+   "notes": "イラストACの規約本文を取得できなかった。公式のライセンスページで確認する。プレミアム素材が混ざるので無料のものを選ぶ",
    "redistribution": false
   },
   {
@@ -369,7 +372,7 @@
     }
    ],
    "status": "要確認",
-   "notes": "",
+   "notes": "イラストACの規約本文を取得できなかった。公式のライセンスページで確認する",
    "redistribution": false
   },
   {
@@ -393,7 +396,7 @@
     }
    ],
    "status": "要確認",
-   "notes": "",
+   "notes": "イラストACの規約本文を取得できなかった。公式のライセンスページで確認する",
    "redistribution": false
   },
   {
@@ -417,7 +420,7 @@
     }
    ],
    "status": "要確認",
-   "notes": "",
+   "notes": "イラストACの規約本文を取得できなかった。公式のライセンスページで確認する",
    "redistribution": false
   },
   {
@@ -441,7 +444,7 @@
     }
    ],
    "status": "要確認",
-   "notes": "",
+   "notes": "イラストACの規約本文を取得できなかった。公式のライセンスページで確認する",
    "redistribution": false
   },
   {
@@ -569,7 +572,7 @@
     }
    ],
    "status": "要確認",
-   "notes": "規約を確認して、この欄を埋める",
+   "notes": "検索では規約が見つからなかった。作者のX(@shibuyamiam)か配布ページで確認する",
    "redistribution": false
   }
  ]

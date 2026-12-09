@@ -22,6 +22,13 @@ select{padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit
 dl{margin:8px 0 0;display:grid;grid-template-columns:5.5em 1fr;gap:4px 8px;font-size:13px}
 dt{opacity:.65}dd{margin:0;min-width:0;overflow-wrap:anywhere}
 a{color:#1d7f6a}
+.toc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:10px 0}
+.toc h2{margin:0 0 6px;font-size:14px}
+.toc details{margin:4px 0}
+.toc summary{cursor:pointer;font-weight:700;font-size:13px}
+.toc ul{margin:4px 0 4px;padding-left:1.2em;font-size:13px}
+.toc li{margin:2px 0;overflow-wrap:anywhere}
+.card{scroll-margin-top:12px}
 .copy{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:center}
 .copy button{padding:10px 16px;border:0;border-radius:10px;background:var(--mint);color:#fff;font:inherit;font-weight:700}
 #out{width:100%;max-width:860px;margin:12px auto 0;display:none}
@@ -35,6 +42,7 @@ a{color:#1d7f6a}
 <select id="t"><option value="">すべての種類</option></select>
 <select id="s"><option value="">すべてのHP</option></select>
 </div>
+<nav class="toc" id="toc" aria-label="目次"></nav>
 <div id="list"></div>
 <section id="out"><p>チェックした素材のクレジット(フッター用のアコーディオン)</p><textarea id="ta" readonly></textarea></section>
 </main>
@@ -52,13 +60,14 @@ fetch("materials.json").then(function(r){return r.json()}).then(function(j){
 });
 function render(){
  var q=document.getElementById("q").value.trim().toLowerCase(),t=document.getElementById("t").value,s=document.getElementById("s").value;
- var h="";
+ var h="",groups={};
  D.materials.forEach(function(m){
   var used=m.usedOn.map(function(u){return (D.sites[u.site]||{name:u.site}).name+" "+u.items}).join(" ");
   var hay=(m.name+" "+m.source+" "+m.author+" "+used).toLowerCase();
   if(q&&hay.indexOf(q)<0)return; if(t&&m.type!==t)return;
   if(s&&!m.usedOn.some(function(u){return u.site===s}))return;
-  h+='<div class="card"><div class="top"><input type="checkbox" data-id="'+m.id+'"'+(sel[m.id]?" checked":"")+'><h2>'+esc(m.name)+'</h2></div>'
+  (groups[m.type]=groups[m.type]||[]).push(m);
+  h+='<div class="card" id="m-'+m.id+'"><div class="top"><input type="checkbox" data-id="'+m.id+'"'+(sel[m.id]?" checked":"")+'><h2>'+esc(m.name)+'</h2></div>'
    +'<div style="margin:4px 0 0 26px"><span class="tag">'+(TYPES[m.type]||m.type)+'</span><span class="tag'+(m.status==="確認済み"?"":" warn")+'">'+esc(m.status)+'</span></div>'
    +'<dl style="margin-left:26px"><dt>出典</dt><dd><a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.source)+'</a></dd>'
    +'<dt>規約</dt><dd>'+esc(m.license)+(m.termsUrl?' (<a href="'+esc(m.termsUrl)+'" target="_blank" rel="noopener">規約ページ</a>)':"")+'</dd>'
@@ -66,6 +75,11 @@ function render(){
    +'<dt>使用先</dt><dd>'+m.usedOn.map(function(u){var st=D.sites[u.site]||{name:u.site};return (st.repo?'<a href="'+esc(st.repo)+'" target="_blank" rel="noopener">'+esc(st.name)+'</a>':esc(st.name))+": "+esc(u.items)}).join("<br>")+'</dd>'
    +(m.notes?'<dt>メモ</dt><dd>'+esc(m.notes)+'</dd>':"")+'</dl></div>';
  });
+ var th='<h2>目次(素材の種類別)</h2>';
+ Object.keys(TYPES).forEach(function(k){ if(!groups[k])return;
+  th+='<details open><summary>'+TYPES[k]+'('+groups[k].length+')</summary><ul>'+groups[k].map(function(m){return '<li><a href="#m-'+m.id+'">'+esc(m.name)+'</a></li>'}).join("")+'</ul></details>';
+ });
+ document.getElementById("toc").innerHTML=Object.keys(groups).length?th:"";
  document.getElementById("list").innerHTML=h||'<p>見つかりませんでした。</p>';
  document.getElementById("n").textContent=Object.keys(sel).filter(function(k){return sel[k]}).length+"件選択";
 }

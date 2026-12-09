@@ -1,0 +1,576 @@
+{
+ "updated": "2026-12-09",
+ "sites": {
+  "hana": {
+   "name": "花詩はな",
+   "repo": "https://github.com/hanauta-hana/hanauta-hana.github.io"
+  },
+  "mogu": {
+   "name": "星屑もぐ",
+   "repo": "https://github.com/hoshikuzu-mogu/hoshikuzu-mogu.github.io"
+  },
+  "shii": {
+   "name": "しぃ",
+   "repo": "https://github.com/shii-room/shii-room.github.io"
+  },
+  "michamaru": {
+   "name": "みちゃﾏﾙ",
+   "repo": "https://github.com/michamaru/michamaru.github.io"
+  },
+  "masaki": {
+   "name": "真咲",
+   "repo": "https://github.com/masaki-room/masaki-room.github.io"
+  }
+ },
+ "materials": [
+  {
+   "id": "tsukatte",
+   "name": "ツカッテ",
+   "type": "illustration",
+   "source": "ツカッテ",
+   "url": "https://tsukatte.com/",
+   "author": "ツカッテ",
+   "license": "商用利用可。再配布は加工しても禁止。画像への直リンク禁止(ダウンロードして使う)。商用で21点以上のイラストを使う対応は受け付けていない。クレジット・加工・Web使用の可否は規約に明記なし",
+   "creditRequired": "規約に記載なし(HPでは表記している)",
+   "credit": {
+    "label": "イラスト",
+    "name": "ツカッテ",
+    "url": "https://tsukatte.com/"
+   },
+   "usedOn": [
+    {
+     "site": "hana",
+     "items": "リボン・花びら・ハート・月・スタンプの花と桜の木・お部屋の毛糸玉"
+    },
+    {
+     "site": "michamaru",
+     "items": "くま・鳥居・神社・絵馬・おみくじ箱・雲・キラキラ・ハート"
+    },
+    {
+     "site": "mogu",
+     "items": "パーティーハット(https://tsukatte.com/party-hat/)"
+    }
+   ],
+   "status": "要確認",
+   "notes": "1つのHPで使う点数が21点を超えないよう注意。Webサイトへの使用と加工は規約に明記がないので、迷うときは運営に確認する",
+   "redistribution": false,
+   "termsUrl": "https://tsukatte.com/terms/"
+  },
+  {
+   "id": "illustimage",
+   "name": "イラストイメージ",
+   "type": "illustration",
+   "source": "イラストイメージ",
+   "url": "https://illustimage.com/",
+   "author": "イラストイメージ",
+   "license": "規約は未確認",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "イラスト",
+    "name": "イラストイメージ",
+    "url": "https://illustimage.com/"
+   },
+   "usedOn": [
+    {
+     "site": "hana",
+     "items": "桜・ふきだし・お部屋の太陽・月・雲・星"
+    },
+    {
+     "site": "mogu",
+     "items": "風船(https://illustimage.com/?dl=6139)"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を確認して、この欄を埋める",
+   "redistribution": false
+  },
+  {
+   "id": "free-icons",
+   "name": "フリーアイコンズ",
+   "type": "icon",
+   "source": "フリーアイコンズ",
+   "url": "https://free-icons.net/",
+   "author": "フリーアイコンズ",
+   "license": "規約は未確認",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "アイコン",
+    "name": "フリーアイコンズ",
+    "url": "https://free-icons.net/"
+   },
+   "usedOn": [
+    {
+     "site": "hana",
+     "items": "ホーム・封筒・ゲーム機・お部屋の掲示板"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を確認して、この欄を埋める",
+   "redistribution": false
+  },
+  {
+   "id": "flat-icon-design",
+   "name": "FLAT ICON DESIGN",
+   "type": "icon",
+   "source": "FLAT ICON DESIGN",
+   "url": "http://flat-icon-design.com/?p=103",
+   "author": "FLAT ICON DESIGN",
+   "license": "規約は未確認",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "アイコン",
+    "name": "FLAT ICON DESIGN",
+    "url": "http://flat-icon-design.com/?p=103"
+   },
+   "usedOn": [
+    {
+     "site": "hana",
+     "items": "お部屋の郵便受け"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を確認して、この欄を埋める",
+   "redistribution": false
+  },
+  {
+   "id": "kenney-furniture-kit",
+   "name": "Kenney Furniture Kit",
+   "type": "3d",
+   "source": "Kenney",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "author": "Kenney",
+   "license": "Kenneyの素材は、公式にはCC0(著作権放棄)として配布されている。この点は未再確認",
+   "creditRequired": "不要(HPでは表記している)",
+   "credit": {
+    "label": "3D家具",
+    "name": "Kenney",
+    "url": "https://kenney.nl/assets/furniture-kit"
+   },
+   "usedOn": [
+    {
+     "site": "hana",
+     "items": "お部屋の3D家具(ベッド・机・本棚・椅子・ラグ・ランプ・植木・ノートPC)"
+    }
+   ],
+   "status": "要確認",
+   "notes": "ライセンス表記を再確認する",
+   "redistribution": false
+  },
+  {
+   "id": "akumu-tenshi",
+   "name": "天使界隈系フリー素材",
+   "type": "illustration",
+   "source": "BOOTH(あくむ病院)",
+   "url": "https://booth.pm/ja/items/5543069",
+   "author": "あくむ病院",
+   "license": "商用利用・加工・加筆OK。再配布、素材単体でのグッズ化、自作発言、うさぎを固定キャラとして使うことは禁止。作者の特例2点はFANBOXの投稿にあり未確認",
+   "creditRequired": "任意(HPでは表記している)",
+   "credit": {
+    "label": "天使界隈系フリー素材",
+    "name": "あくむ病院",
+    "url": "https://booth.pm/ja/items/5543069"
+   },
+   "usedOn": [
+    {
+     "site": "mogu",
+     "items": "使用箇所は未記録"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "透過PNGスタンプ51種(約500px)・背景4種・肉球パターン2種。約500pxなので小さく使う",
+   "redistribution": false
+  },
+  {
+   "id": "konzaki-trecas",
+   "name": "天使界隈トレカ風素材",
+   "type": "illustration",
+   "source": "BOOTH(紺崎イラスト堂)",
+   "url": "https://booth.pm/ja/items/6981268",
+   "author": "紺崎イラスト堂",
+   "license": "規約は未確認",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "天使界隈トレカ風素材",
+    "name": "紺崎イラスト堂",
+    "url": "https://booth.pm/ja/items/6981268"
+   },
+   "usedOn": [
+    {
+     "site": "mogu",
+     "items": "使用箇所は未記録"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を確認して、この欄を埋める",
+   "redistribution": false
+  },
+  {
+   "id": "sasami-tanuki",
+   "name": "たぬきのイラスト",
+   "type": "illustration",
+   "source": "BOOTH(ササミストリート)",
+   "url": "https://booth.pm/ja/items/4996583",
+   "author": "ササミストリート",
+   "license": "規約は未確認",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "たぬきのイラスト",
+    "name": "ササミストリート",
+    "url": "https://booth.pm/ja/items/4996583"
+   },
+   "usedOn": [
+    {
+     "site": "mogu",
+     "items": "アイコンのたぬき(15種、訪問のたびに変わる)"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を確認して、この欄を埋める",
+   "redistribution": false
+  },
+  {
+   "id": "kanzashi-bubble",
+   "name": "しゃぼん玉",
+   "type": "illustration",
+   "source": "BOOTH(かわいい素材屋さん・甘樫)",
+   "url": "https://booth.pm/ja/items/7387531",
+   "author": "甘樫",
+   "license": "規約は未確認",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "しゃぼん玉",
+    "name": "甘樫(BOOTH・かわいい素材屋さん)",
+    "url": "https://booth.pm/ja/items/7387531"
+   },
+   "usedOn": [
+    {
+     "site": "michamaru",
+     "items": "しゃぼん玉"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を確認して、この欄を埋める",
+   "redistribution": false
+  },
+  {
+   "id": "noto-emoji",
+   "name": "Noto Emoji",
+   "type": "emoji",
+   "source": "Google(GitHub)",
+   "url": "https://github.com/googlefonts/noto-emoji",
+   "author": "Google",
+   "license": "Apache License 2.0(HPのクレジットに記載)。再配布する場合はライセンス表記が必要",
+   "creditRequired": "表記している(Apache 2.0)",
+   "credit": {
+    "label": "大きな雲",
+    "name": "Noto Emoji",
+    "url": "https://github.com/googlefonts/noto-emoji"
+   },
+   "usedOn": [
+    {
+     "site": "michamaru",
+     "items": "大きな雲"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "Apache 2.0なので、ファイルを置く場合はLICENSEも添える",
+   "redistribution": false
+  },
+  {
+   "id": "chicodeza",
+   "name": "チコデザ",
+   "type": "illustration",
+   "source": "チコデザ",
+   "url": "https://chicodeza.com/",
+   "author": "チコデザ",
+   "license": "クレジット表記なしで使えると案内されている素材がある。一部は有料(500円)の素材",
+   "creditRequired": "素材による(HPでは表記している)",
+   "credit": {
+    "label": "蝶のイラスト",
+    "name": "チコデザ",
+    "url": "https://chicodeza.com/"
+   },
+   "usedOn": [
+    {
+     "site": "masaki",
+     "items": "蝶のイラスト"
+    }
+   ],
+   "status": "要確認",
+   "notes": "使う素材ごとに規約を確認する",
+   "redistribution": false
+  },
+  {
+   "id": "illustrator-factory",
+   "name": "Illustrator Factory(ケーキ)",
+   "type": "illustration",
+   "source": "Illustrator Factory",
+   "url": "https://illustrator-factory.com/clip-art-of-various-cakes/",
+   "author": "Illustrator Factory",
+   "license": "規約は未確認",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "ケーキのイラスト",
+    "name": "Illustrator Factory",
+    "url": "https://illustrator-factory.com/clip-art-of-various-cakes/"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "ケーキ"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を確認して、この欄を埋める",
+   "redistribution": false
+  },
+  {
+   "id": "ac-nemoto-cake",
+   "name": "豪華ケーキ(ねもとしょうが)",
+   "type": "illustration",
+   "source": "イラストAC(ねもとしょうが)",
+   "url": "https://www.ac-illust.com/main/profile.php?id=ZSzHkq83&area=1",
+   "author": "ねもとしょうが",
+   "license": "イラストACの利用規約に従う(未再確認)。プレミアム素材が混ざるので無料のものを選ぶ",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "豪華ケーキのイラスト",
+    "name": "イラストAC(ねもとしょうが)",
+    "url": "https://www.ac-illust.com/main/profile.php?id=ZSzHkq83&area=1"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "豪華ケーキ"
+    }
+   ],
+   "status": "要確認",
+   "notes": "イラストACの規約を確認する",
+   "redistribution": false
+  },
+  {
+   "id": "ac-osashimi-stollen",
+   "name": "シュトーレン(おさしみ)",
+   "type": "illustration",
+   "source": "イラストAC(おさしみ)",
+   "url": "https://www.ac-illust.com/main/detail.php?id=23310415",
+   "author": "おさしみ",
+   "license": "イラストACの利用規約に従う(未再確認)",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "シュトーレンのイラスト",
+    "name": "イラストAC(おさしみ)",
+    "url": "https://www.ac-illust.com/main/detail.php?id=23310415"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "シュトーレン"
+    }
+   ],
+   "status": "要確認",
+   "notes": "",
+   "redistribution": false
+  },
+  {
+   "id": "ac-misuke-candyhouse",
+   "name": "お菓子の家(MisukE)",
+   "type": "illustration",
+   "source": "イラストAC(MisukE)",
+   "url": "https://www.ac-illust.com/main/detail.php?id=28057858",
+   "author": "MisukE",
+   "license": "イラストACの利用規約に従う(未再確認)",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "お菓子の家のイラスト",
+    "name": "イラストAC(MisukE)",
+    "url": "https://www.ac-illust.com/main/detail.php?id=28057858"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "お菓子の家"
+    }
+   ],
+   "status": "要確認",
+   "notes": "",
+   "redistribution": false
+  },
+  {
+   "id": "ac-gacha-machine",
+   "name": "ガチャマシン",
+   "type": "illustration",
+   "source": "イラストAC",
+   "url": "https://www.ac-illust.com/main/detail.php?id=1668502",
+   "author": "(作者名は未記録)",
+   "license": "イラストACの利用規約に従う(未再確認)",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "ガチャマシンのイラスト",
+    "name": "イラストAC",
+    "url": "https://www.ac-illust.com/main/detail.php?id=1668502"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "ガチャマシン"
+    }
+   ],
+   "status": "要確認",
+   "notes": "",
+   "redistribution": false
+  },
+  {
+   "id": "ac-gacha-capsule",
+   "name": "ガチャカプセル",
+   "type": "illustration",
+   "source": "イラストAC",
+   "url": "https://www.ac-illust.com/main/detail.php?id=26384091",
+   "author": "(作者名は未記録)",
+   "license": "イラストACの利用規約に従う(未再確認)",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "ガチャカプセルのイラスト",
+    "name": "イラストAC",
+    "url": "https://www.ac-illust.com/main/detail.php?id=26384091"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "ガチャカプセル"
+    }
+   ],
+   "status": "要確認",
+   "notes": "",
+   "redistribution": false
+  },
+  {
+   "id": "musmus-bgm-167",
+   "name": "MusMus watson「HONEY BEE CRASH !」",
+   "type": "bgm",
+   "source": "MusMus",
+   "url": "https://musmus.main.jp/",
+   "author": "watson",
+   "license": "クレジット表示が必要",
+   "creditRequired": "必須",
+   "credit": {
+    "label": "スイーツ合体のBGM",
+    "name": "MusMus(watson「HONEY BEE CRASH !」)",
+    "url": "https://musmus.main.jp/"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "スイーツ合体のBGM(BGM-167)。ゲーム画面とトップのCREDITに載せている"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "クレジットは必ず載せる",
+   "redistribution": false
+  },
+  {
+   "id": "musmus-bgm-087",
+   "name": "MusMus watson「キミにあげる!」",
+   "type": "bgm",
+   "source": "MusMus",
+   "url": "https://musmus.main.jp/",
+   "author": "watson",
+   "license": "クレジット表示が必要",
+   "creditRequired": "必須",
+   "credit": {
+    "label": "スイーツナインのBGM",
+    "name": "MusMus(watson「キミにあげる!」)",
+    "url": "https://musmus.main.jp/"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "スイーツナインのBGM(BGM-087)。ナインの画面とトップのCREDITに載せている"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "クレジットは必ず載せる",
+   "redistribution": false
+  },
+  {
+   "id": "taira-komori-se",
+   "name": "効果音で遊ぼう!(小森平)",
+   "type": "se",
+   "source": "効果音で遊ぼう!(小森平)",
+   "url": "https://taira-komori.net/",
+   "author": "小森平",
+   "license": "商用・加工・製品への組込みOK、連絡不要。素材そのものの再配布・販売、効果音ファイルへの直リンク、scratchでの利用は禁止。リンク表示は「できれば」のお願い",
+   "creditRequired": "任意(お願い)。HPでは表記している",
+   "credit": {
+    "label": "効果音",
+    "name": "効果音で遊ぼう!(小森平)",
+    "url": "https://taira-komori.net/"
+   },
+   "usedOn": [
+    {
+     "site": "shii",
+     "items": "スイーツ合体・ナインなどのゲーム効果音(poka01・jump系・select系・death02など)"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "ダウンロードして自分のサイトに置いて使う。元ファイルはMacの /Users/hiro/Downloads/game01 にある",
+   "redistribution": false
+  },
+  {
+   "id": "google-fonts",
+   "name": "Google Fonts",
+   "type": "font",
+   "source": "Google Fonts",
+   "url": "https://fonts.google.com/",
+   "author": "各フォントの作者",
+   "license": "各フォントのライセンス(多くはSIL OFL)に従う。商用利用可",
+   "creditRequired": "不要(HPでは表記している)",
+   "credit": {
+    "label": "Font",
+    "name": "Google Fonts",
+    "url": "https://fonts.google.com/"
+   },
+   "usedOn": [
+    {
+     "site": "hana",
+     "items": "各ページの文字"
+    },
+    {
+     "site": "mogu",
+     "items": "DotGothic16, VT323, Syncopate, Cormorant Garamond, Zen Kaku Gothic New"
+    },
+    {
+     "site": "shii",
+     "items": "DotGothic16, Yomogi, Great Vibes, Playfair Display"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "",
+   "redistribution": false
+  },
+  {
+   "id": "isekai-grimoire",
+   "name": "ISEKAI-grimoire",
+   "type": "font",
+   "source": "作者のX",
+   "url": "https://x.com/shibuyamiam",
+   "author": "Hitomi Shibuya",
+   "license": "規約は未確認",
+   "creditRequired": "未確認",
+   "credit": {
+    "label": "Font: ISEKAI-grimoire",
+    "name": "Hitomi Shibuya",
+    "url": "https://x.com/shibuyamiam"
+   },
+   "usedOn": [
+    {
+     "site": "mogu",
+     "items": "使用箇所は未記録"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を確認して、この欄を埋める",
+   "redistribution": false
+  }
+ ]
+}

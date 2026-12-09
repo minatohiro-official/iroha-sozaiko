@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>イロハミント 素材ライブラリ</title>
+<style>
+:root{--bg:#f4fbf8;--fg:#1f3a33;--mint:#3fb59a;--card:#fff;--line:#d5e8e1;--warn:#c2410c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 system-ui,"Hiragino Sans","Noto Sans JP",sans-serif}
+header{padding:20px 16px 8px;max-width:860px;margin:0 auto}
+h1{margin:0;font-size:20px}
+header p{margin:4px 0 0;font-size:13px;opacity:.75}
+main{max-width:860px;margin:0 auto;padding:8px 16px 120px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+input[type=search]{flex:1 1 200px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+select{padding:10px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+.top{display:flex;gap:8px;align-items:flex-start}
+.top input{margin-top:6px;flex:none}
+.top h2{margin:0;font-size:16px;flex:1;min-width:0;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:99px;background:#e3f5ef;color:#217a66;margin-right:4px}
+.tag.warn{background:#ffedd5;color:var(--warn)}
+dl{margin:8px 0 0;display:grid;grid-template-columns:5.5em 1fr;gap:4px 8px;font-size:13px}
+dt{opacity:.65}dd{margin:0;min-width:0;overflow-wrap:anywhere}
+a{color:#1d7f6a}
+.copy{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:10px;align-items:center;justify-content:center}
+.copy button{padding:10px 16px;border:0;border-radius:10px;background:var(--mint);color:#fff;font:inherit;font-weight:700}
+#out{width:100%;max-width:860px;margin:12px auto 0;display:none}
+#out textarea{width:100%;height:180px;font:12px/1.5 ui-monospace,monospace;border:1px solid var(--line);border-radius:10px;padding:10px}
+</style></head><body>
+<header><h1>イロハミント 素材ライブラリ</h1>
+<p>HP制作で使った無料素材の出典・規約・使用先の一覧です。素材ファイルは置かず、出典サイトから入手します。</p></header>
+<main>
+<div class="bar">
+<input type="search" id="q" placeholder="素材名・出典・使用先で検索">
+<select id="t"><option value="">すべての種類</option></select>
+<select id="s"><option value="">すべてのHP</option></select>
+</div>
+<div id="list"></div>
+<section id="out"><p>チェックした素材のクレジット(フッター用のアコーディオン)</p><textarea id="ta" readonly></textarea></section>
+</main>
+<div class="copy"><span id="n">0件選択</span><button id="gen" type="button">クレジットHTMLを作る</button></div>
+<script>
+var TYPES={illustration:"イラスト",icon:"アイコン","3d":"3D",emoji:"絵文字",bgm:"BGM",se:"効果音",font:"フォント"};
+var D,sel={};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+fetch("materials.json").then(function(r){return r.json()}).then(function(j){
+ D=j;
+ var t=document.getElementById("t"),s=document.getElementById("s");
+ Object.keys(TYPES).forEach(function(k){t.insertAdjacentHTML("beforeend",'<option value="'+k+'">'+TYPES[k]+'</option>')});
+ Object.keys(j.sites).forEach(function(k){s.insertAdjacentHTML("beforeend",'<option value="'+k+'">'+esc(j.sites[k].name)+'</option>')});
+ render();
+});
+function render(){
+ var q=document.getElementById("q").value.trim().toLowerCase(),t=document.getElementById("t").value,s=document.getElementById("s").value;
+ var h="";
+ D.materials.forEach(function(m){
+  var used=m.usedOn.map(function(u){return (D.sites[u.site]||{name:u.site}).name+" "+u.items}).join(" ");
+  var hay=(m.name+" "+m.source+" "+m.author+" "+used).toLowerCase();
+  if(q&&hay.indexOf(q)<0)return; if(t&&m.type!==t)return;
+  if(s&&!m.usedOn.some(function(u){return u.site===s}))return;
+  h+='<div class="card"><div class="top"><input type="checkbox" data-id="'+m.id+'"'+(sel[m.id]?" checked":"")+'><h2>'+esc(m.name)+'</h2></div>'
+   +'<div style="margin:4px 0 0 26px"><span class="tag">'+(TYPES[m.type]||m.type)+'</span><span class="tag'+(m.status==="確認済み"?"":" warn")+'">'+esc(m.status)+'</span></div>'
+   +'<dl style="margin-left:26px"><dt>出典</dt><dd><a href="'+esc(m.url)+'" target="_blank" rel="noopener">'+esc(m.source)+'</a></dd>'
+   +'<dt>規約</dt><dd>'+esc(m.license)+(m.termsUrl?' (<a href="'+esc(m.termsUrl)+'" target="_blank" rel="noopener">規約ページ</a>)':"")+'</dd>'
+   +'<dt>クレジット</dt><dd>'+esc(m.creditRequired)+'</dd>'
+   +'<dt>使用先</dt><dd>'+m.usedOn.map(function(u){var st=D.sites[u.site]||{name:u.site};return (st.repo?'<a href="'+esc(st.repo)+'" target="_blank" rel="noopener">'+esc(st.name)+'</a>':esc(st.name))+": "+esc(u.items)}).join("<br>")+'</dd>'
+   +(m.notes?'<dt>メモ</dt><dd>'+esc(m.notes)+'</dd>':"")+'</dl></div>';
+ });
+ document.getElementById("list").innerHTML=h||'<p>見つかりませんでした。</p>';
+ document.getElementById("n").textContent=Object.keys(sel).filter(function(k){return sel[k]}).length+"件選択";
+}
+["q","t","s"].forEach(function(i){document.getElementById(i).addEventListener("input",render)});
+document.getElementById("list").addEventListener("change",function(e){var id=e.target.getAttribute("data-id");if(id){sel[id]=e.target.checked;render()}});
+document.getElementById("gen").addEventListener("click",function(){
+ var ids=Object.keys(sel).filter(function(k){return sel[k]});
+ if(!ids.length){alert("素材にチェックを入れてください");return}
+ var li=D.materials.filter(function(m){return sel[m.id]}).map(function(m){
+  return '    <li>'+esc(m.credit.label)+' / <a href="'+esc(m.credit.url)+'" target="_blank" rel="noopener">'+esc(m.credit.name)+'</a></li>'}).join("\n");
+ var html='<details class="credit">\n  <summary>CREDIT</summary>\n  <ul>\n'+li+'\n    <li>ホームページ制作 / <a href="https://minatohiro-official.github.io/iroha-minto/" target="_blank" rel="noopener">イロハミント / IROHA MINTO</a>(湊音ヒロ)</li>\n  </ul>\n</details>';
+ var o=document.getElementById("out"),ta=document.getElementById("ta");
+ ta.value=html;o.style.display="block";ta.select();
+ try{navigator.clipboard.writeText(html)}catch(e){}
+ o.scrollIntoView({behavior:"smooth"});
+});
+</script></body></html>

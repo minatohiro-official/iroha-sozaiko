@@ -48,7 +48,7 @@ a{color:#1d7f6a}
 </main>
 <div class="copy"><span id="n">0件選択</span><button id="gen" type="button">クレジットHTMLを作る</button></div>
 <script>
-var TYPES={illustration:"イラスト",icon:"アイコン","3d":"3D",emoji:"絵文字",bgm:"BGM",se:"効果音",font:"フォント"};
+var TYPES={illustration:"イラスト",icon:"アイコン","3d":"3D",emoji:"絵文字",bgm:"BGM",se:"効果音",font:"フォント",photo:"写真",original:"依頼者の素材"};
 var D,sel={};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 fetch("materials.json").then(function(r){return r.json()}).then(function(j){

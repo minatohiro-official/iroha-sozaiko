@@ -20,6 +20,10 @@
   "masaki": {
    "name": "真咲",
    "repo": "https://github.com/masaki-room/masaki-room.github.io"
+  },
+  "pikachu": {
+   "name": "ぴかちゅー",
+   "repo": "https://github.com/pikachu-room/pikachu-room.github.io"
   }
  },
  "materials": [
@@ -545,6 +549,10 @@
     {
      "site": "shii",
      "items": "DotGothic16, Yomogi, Great Vibes, Playfair Display"
+    },
+    {
+     "site": "pikachu",
+     "items": "Staatliches(英数字)・Kaisei Decol(日本語)"
     }
    ],
    "status": "確認済み",
@@ -573,6 +581,78 @@
    ],
    "status": "要確認",
    "notes": "検索では配布元も規約も見つからなかった(2026-12-09)。作者のX(@shibuyamiam)に直接確認する",
+   "redistribution": false
+  },
+  {
+   "id": "illustcenter-alcohol",
+   "name": "お酒のイラスト(イラストセンター)",
+   "type": "illustration",
+   "source": "イラストセンター",
+   "url": "https://illustcenter.com/2026/03/01/alcohol/",
+   "author": "イラストセンター",
+   "license": "利用条件は2026-12-04に湊音さんが確認済み。内容はこの一覧に未記録",
+   "creditRequired": "未記録(HPにはまだ表記していない)",
+   "credit": {
+    "label": "お酒のイラスト",
+    "name": "イラストセンター",
+    "url": "https://illustcenter.com/2026/03/01/alcohol/"
+   },
+   "usedOn": [
+    {
+     "site": "pikachu",
+     "items": "お酒の瓶・グラスの絵(メニューの棚、カードの縁、フッター)"
+    }
+   ],
+   "status": "要確認",
+   "notes": "規約を見直して、この欄を埋める。ぴかちゅーHPのフッターにクレジットを足す必要がある",
+   "redistribution": false
+  },
+  {
+   "id": "pikachu-bar-photo",
+   "name": "バーカウンターの写真",
+   "type": "photo",
+   "source": "出典不明",
+   "url": "",
+   "author": "",
+   "license": "出典と利用条件が未記録(2026-12-04に利用条件の確認は済んだと聞いている)",
+   "creditRequired": "未記録",
+   "credit": {
+    "label": "バーカウンターの写真",
+    "name": "(出典を記入)",
+    "url": ""
+   },
+   "usedOn": [
+    {
+     "site": "pikachu",
+     "items": "全ページ共通の固定背景(bar.webp・counter.webp)"
+    }
+   ],
+   "status": "要確認",
+   "notes": "出典サイトが分かれば記録して、HPのクレジットに載せる",
+   "redistribution": false
+  },
+  {
+   "id": "pikachu-own-art",
+   "name": "ぴかちゅーさん本人の絵・写真",
+   "type": "original",
+   "source": "依頼者本人の提供",
+   "url": "",
+   "author": "ぴかちゅー",
+   "license": "依頼者本人から受け取った素材(立ち絵・チビキャラ・ネズミの絵・イラスト・活動写真)。他のHPには使わない",
+   "creditRequired": "不要",
+   "credit": {
+    "label": "イラスト",
+    "name": "ぴかちゅー",
+    "url": ""
+   },
+   "usedOn": [
+    {
+     "site": "pikachu",
+     "items": "立ち絵・チビキャラ・ネズミの絵・ギャラリーのイラストと写真"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "このHP専用。素材庫からほかのHPへは使わない",
    "redistribution": false
   }
  ]

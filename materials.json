@@ -28,6 +28,10 @@
   "osumin": {
    "name": "おすみん",
    "repo": "https://github.com/osumin-room/osumin-room.github.io"
+  },
+  "sozaiko": {
+   "name": "イロハ素材庫",
+   "repo": "https://github.com/minatohiro-official/iroha-sozaiko"
   }
  },
  "materials": [
@@ -687,6 +691,10 @@
     {
      "site": "osumin",
      "items": "足跡(paw-print-fill)・背景やオープニングの足あと"
+    },
+    {
+     "site": "sozaiko",
+     "items": "ホーム画面アイコン(たからばこ)"
     }
    ],
    "status": "確認済み",

@@ -2,6 +2,12 @@
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>イロハ素材庫</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#315f53">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="素材庫">
 <style>
 :root{--bg:#f4fbf8;--fg:#1f3a33;--mint:#3fb59a;--card:#fff;--line:#d5e8e1;--warn:#c2410c}
 *{box-sizing:border-box}
@@ -96,4 +102,7 @@ document.getElementById("gen").addEventListener("click",function(){
  try{navigator.clipboard.writeText(html)}catch(e){}
  o.scrollIntoView({behavior:"smooth"});
 });
-</script></body></html>
+</script>
+<p style="text-align:center;font-size:11px;opacity:.6;margin:0 0 24px">アイコン / <a href="https://phosphoricons.com" target="_blank" rel="noopener">Phosphor Icons</a>(MIT License)</p>
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});</script>
+</body></html>

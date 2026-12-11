@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "sites": {
   "hana": {
    "name": "花詩はな",
@@ -24,6 +24,10 @@
   "pikachu": {
    "name": "ぴかちゅー",
    "repo": "https://github.com/pikachu-room/pikachu-room.github.io"
+  },
+  "osumin": {
+   "name": "おすみん",
+   "repo": "https://github.com/osumin-room/osumin-room.github.io"
   }
  },
  "materials": [
@@ -553,6 +557,10 @@
     {
      "site": "pikachu",
      "items": "Staatliches(英数字)・Kaisei Decol(日本語)"
+    },
+    {
+     "site": "osumin",
+     "items": "Mochiy Pop One(見出し)・Kiwi Maru(本文)"
     }
    ],
    "status": "確認済み",
@@ -655,6 +663,105 @@
     {
      "site": "pikachu",
      "items": "立ち絵・チビキャラ・ネズミの絵・ギャラリーのイラストと写真"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "このHP専用。素材庫からほかのHPへは使わない",
+   "redistribution": false
+  },
+  {
+   "id": "phosphor-icons",
+   "name": "Phosphor Icons(足跡)",
+   "type": "icon",
+   "source": "Phosphor Icons",
+   "url": "https://phosphoricons.com",
+   "author": "Phosphor Icons",
+   "license": "MIT License。商用利用・加工可。再配布する場合は著作権表示とライセンス文を添える",
+   "creditRequired": "MITのため、ファイルを配布する場合は表記が必要(HPでは表記している)",
+   "credit": {
+    "label": "アイコン（羽・足跡）",
+    "name": "Phosphor Icons",
+    "url": "https://phosphoricons.com"
+   },
+   "usedOn": [
+    {
+     "site": "osumin",
+     "items": "足跡(paw-print-fill)・背景やオープニングの足あと"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "ライセンス文はおすみんHPの img/PHOSPHOR-LICENSE.txt に同梱",
+   "redistribution": false,
+   "termsUrl": "https://github.com/phosphor-icons/core/blob/main/LICENSE"
+  },
+  {
+   "id": "twemoji-wing",
+   "name": "Twemoji(翼)",
+   "type": "emoji",
+   "source": "Twemoji(jdecked/twemoji)",
+   "url": "https://github.com/jdecked/twemoji",
+   "author": "Twitter, Inc and other contributors",
+   "license": "画像はCC BY 4.0。商用利用・加工可。作者のクレジット表記が必要",
+   "creditRequired": "必要(CC BY 4.0)。HPでは表記している",
+   "credit": {
+    "label": "翼",
+    "name": "Twemoji（© Twitter, Inc and other contributors、CC-BY 4.0）",
+    "url": "https://github.com/jdecked/twemoji"
+   },
+   "usedOn": [
+    {
+     "site": "osumin",
+     "items": "オープニングのロゴの左右の天使の羽(絵文字🪽)"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "ライセンス文はおすみんHPの img/TWEMOJI-LICENSE.txt に同梱",
+   "redistribution": false,
+   "termsUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "id": "game-icons-lorc",
+   "name": "game-icons.net(Lorc・羽根)",
+   "type": "icon",
+   "source": "game-icons.net",
+   "url": "https://game-icons.net",
+   "author": "Lorc",
+   "license": "CC BY 3.0。商用利用・加工可。作者のクレジット表記が必要",
+   "creditRequired": "必要(CC BY 3.0)。HPでは表記している",
+   "credit": {
+    "label": "羽根",
+    "name": "Lorc（game-icons.net、CC BY 3.0）",
+    "url": "https://game-icons.net"
+   },
+   "usedOn": [
+    {
+     "site": "osumin",
+     "items": "背景やオープニングに舞う羽根(黒い背景を取り除いて使用)"
+    }
+   ],
+   "status": "確認済み",
+   "notes": "ライセンス文はおすみんHPの img/GAME-ICONS-LICENSE.txt に同梱",
+   "redistribution": false,
+   "termsUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "id": "osumin-own-art",
+   "name": "おすみんさん本人の絵・動画",
+   "type": "original",
+   "source": "依頼者本人の提供",
+   "url": "",
+   "author": "おすみん",
+   "license": "依頼者本人から受け取った素材(イラスト・ちびキャラ・ロゴ・配信の切り抜き動画)。他のHPには使わない",
+   "creditRequired": "不要",
+   "credit": {
+    "label": "イラスト",
+    "name": "おすみん",
+    "url": ""
+   },
+   "usedOn": [
+    {
+     "site": "osumin",
+     "items": "立ち絵・ちびキャラ・ロゴ・背景イラスト・MOVIEの動画5本"
     }
    ],
    "status": "確認済み",
